@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Europe Days Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <header>
+            <h1>🌍 Europe Days Quiz</h1>
+            <p>Expand your horizon (Level B2+)</p>
+        </header>
+
+        <div id="quiz">
+            <div class="image-box">
+                <img id="question-image" src="" alt="Europe Culture">
+            </div>
+            
+            <div class="question-box">
+                <h2 id="question-text">Loading...</h2>
+                <div id="options" class="options-grid"></div>
+            </div>
+
+            <div id="explanation-container" class="hidden">
+                <p id="explanation-text"></p>
+                <button id="next-btn" class="next-btn">Next Question ➔</button>
+            </div>
+
+            <div class="footer-info">
+                <p>Question <span id="current-index">1</span> of 30</p>
+                <p>Score: <span id="score">0</span></p>
+            </div>
+        </div>
+
+        <div id="result-screen" class="hidden">
+            <h2>Session Complete! 🥂</h2>
+            <p>Your cultural journey score: <span id="final-score">0</span> / 30</p>
+            <button onclick="location.reload()">Start New Set</button>
+        </div>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>

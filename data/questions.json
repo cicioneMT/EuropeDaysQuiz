@@ -1,0 +1,182 @@
+[
+  {
+    "question": "Which Swedish pop group, winners of Eurovision 1974, has a museum dedicated to them in Stockholm?",
+    "options": ["ABBA", "Roxette", "Ace of Base", "The Cardigans"],
+    "answer": "ABBA",
+    "keyword": "ABBA band"
+  },
+  {
+    "question": "The 'Metamorphosis' is a famous novella by which Prague-born author, known for his surreal and nightmarish themes?",
+    "options": ["Milan Kundera", "Franz Kafka", "Albert Camus", "Anton Chekhov"],
+    "answer": "Franz Kafka",
+    "keyword": "Prague Kafka"
+  },
+  {
+    "question": "Which Spanish artist is world-renowned for his melting clocks in the painting 'The Persistence of Memory'?",
+    "options": ["Pablo Picasso", "Joan Miró", "Salvador Dalí", "Francisco Goya"],
+    "answer": "Salvador Dalí",
+    "keyword": "Salvador Dali"
+  },
+  {
+    "question": "The wireless technology 'Bluetooth' was actually named after a 10th-century king from which region?",
+    "options": ["The Balkans", "Scandinavia", "The Baltics", "Iberian Peninsula"],
+    "answer": "Scandinavia",
+    "keyword": "Viking King"
+  },
+  {
+    "question": "Which Greek philosopher is credited with the phrase 'I know that I know nothing'?",
+    "options": ["Aristotle", "Plato", "Socrates", "Pythagoras"],
+    "answer": "Socrates",
+    "keyword": "Ancient Greece"
+  },
+  {
+    "question": "The colorful 'Rubik's Cube' was invented in 1974 by an architect from which Central European country?",
+    "options": ["Poland", "Hungary", "Czech Republic", "Austria"],
+    "answer": "Hungary",
+    "keyword": "Rubiks Cube"
+  },
+  {
+    "question": "Which Baltic capital is famous for having one of the best-preserved Medieval Old Towns in Europe?",
+    "options": ["Riga", "Vilnius", "Tallinn", "Helsinki"],
+    "answer": "Tallinn",
+    "keyword": "Tallinn Old Town"
+  },
+  {
+    "question": "Nikola Tesla, the visionary inventor, was born in a village in which modern-day Balkan country?",
+    "options": ["Serbia", "Bulgaria", "Croatia", "Romania"],
+    "answer": "Croatia",
+    "keyword": "Nikola Tesla"
+  },
+  {
+    "question": "The 'Little Mermaid' statue, inspired by Hans Christian Andersen's fairy tales, is a symbol of which city?",
+    "options": ["Oslo", "Copenhagen", "Stockholm", "Reykjavik"],
+    "answer": "Copenhagen",
+    "keyword": "Copenhagen Mermaid"
+  },
+  {
+    "question": "Which musical genre, characterized by its soulful and mournful tunes, is a national symbol of Portugal?",
+    "options": ["Flamenco", "Fado", "Salsa", "Opera"],
+    "answer": "Fado",
+    "keyword": "Lisbon Fado"
+  },
+  {
+    "question": "The famous 'Bauhaus' school of design and architecture originated in which country?",
+    "options": ["Switzerland", "Germany", "Austria", "Netherlands"],
+    "answer": "Germany",
+    "keyword": "Bauhaus architecture"
+  },
+  {
+    "question": "In Finnish culture, what is considered a 'must-have' social experience, with over 3 million of them in the country?",
+    "options": ["Ice fishing", "Forest hiking", "Sauna", "Karaoke"],
+    "answer": "Sauna",
+    "keyword": "Finnish Sauna"
+  },
+  {
+    "question": "Which 17th-century Dutch painter is famous for 'Girl with a Pearl Earring'?",
+    "options": ["Rembrandt", "Johannes Vermeer", "Vincent van Gogh", "Piet Mondrian"],
+    "answer": "Johannes Vermeer",
+    "keyword": "Vermeer painting"
+  },
+  {
+    "question": "The legendary 'Dracula' was inspired by Vlad the Impaler, a ruler from which historical region?",
+    "options": ["Transylvania", "Dalmatia", "Bavaria", "Andalusia"],
+    "answer": "Transylvania",
+    "keyword": "Bran Castle"
+  },
+  {
+    "question": "Which Mediterranean island is the legendary birthplace of the goddess Aphrodite?",
+    "options": ["Crete", "Malta", "Cyprus", "Sicily"],
+    "answer": "Cyprus",
+    "keyword": "Cyprus sea"
+  },
+  {
+    "question": "The world-famous 'LEGO' bricks were invented in a small carpenter's workshop in which country?",
+    "options": ["Sweden", "Norway", "Denmark", "Germany"],
+    "answer": "Denmark",
+    "keyword": "Lego bricks"
+  },
+  {
+    "question": "Which influential physicist, famous for the theory of relativity, was born in Ulm, Germany?",
+    "options": ["Isaac Newton", "Albert Einstein", "Niels Bohr", "Max Planck"],
+    "answer": "Albert Einstein",
+    "keyword": "Albert Einstein"
+  },
+  {
+    "question": "The 'Don Quixote' novel, often called the first modern novel, was written by which Spanish author?",
+    "options": ["Federico García Lorca", "Miguel de Cervantes", "Lope de Vega", "Gabriel García Márquez"],
+    "answer": "Miguel de Cervantes",
+    "keyword": "Don Quixote"
+  },
+  {
+    "question": "Which Northern European country is known as the 'Land of Fire and Ice' due to its glaciers and volcanoes?",
+    "options": ["Norway", "Iceland", "Greenland", "Finland"],
+    "answer": "Iceland",
+    "keyword": "Iceland Volcano"
+  },
+  {
+    "question": "The 'Nobel Prize' was established by Alfred Nobel, who was the inventor of which substance?",
+    "options": ["Gunpowder", "Dynamite", "Penicillin", "Aspirin"],
+    "answer": "Dynamite",
+    "keyword": "Nobel Prize"
+  },
+  {
+    "question": "Which musical genius was born in Salzburg and started composing at the age of five?",
+    "options": ["Beethoven", "Bach", "Mozart", "Wagner"],
+    "answer": "Mozart",
+    "keyword": "Mozart Salzburg"
+  },
+  {
+    "question": "The software 'Skype' was originally developed by programmers from which Baltic nation?",
+    "options": ["Lithuania", "Latvia", "Estonia", "Finland"],
+    "answer": "Estonia",
+    "keyword": "Estonia technology"
+  },
+  {
+    "question": "Which folk dance, involving intricate footwork and guitar, is the heart of Andalusia's culture?",
+    "options": ["Tango", "Flamenco", "Bolero", "Polka"],
+    "answer": "Flamenco",
+    "keyword": "Flamenco dancer"
+  },
+  {
+    "question": "The 'Brothers Grimm', famous for their collection of fairy tales, were academics from which country?",
+    "options": ["Germany", "Switzerland", "Denmark", "Poland"],
+    "answer": "Germany",
+    "keyword": "Fairytale Forest"
+  },
+  {
+    "question": "Which city is home to the 'Acropolis', the ancient citadel containing the remains of the Parthenon?",
+    "options": ["Rome", "Athens", "Istanbul", "Naples"],
+    "answer": "Athens",
+    "keyword": "Acropolis Athens"
+  },
+  {
+    "question": "The global music streaming giant 'Spotify' was founded in which country in 2006?",
+    "options": ["USA", "Sweden", "UK", "Norway"],
+    "answer": "Sweden",
+    "keyword": "Music headphones"
+  },
+  {
+    "question": "Which Polish astronomer 'stopped the Sun and moved the Earth' by proposing the heliocentric system?",
+    "options": ["Galileo Galilei", "Nicolaus Copernicus", "Johannes Kepler", "Isaac Newton"],
+    "answer": "Nicolaus Copernicus",
+    "keyword": "Copernicus Space"
+  },
+  {
+    "question": "The 'Guernica' painting, a powerful anti-war statement, was created by which artist?",
+    "options": ["Salvador Dalí", "Pablo Picasso", "Diego Velázquez", "Frida Kahlo"],
+    "answer": "Pablo Picasso",
+    "keyword": "Picasso Art"
+  },
+  {
+    "question": "Which Balkan river is the second-longest in Europe and flows through ten countries?",
+    "options": ["The Rhine", "The Danube", "The Volga", "The Seine"],
+    "answer": "The Danube",
+    "keyword": "Danube River"
+  },
+  {
+    "question": "The concept of 'Hygge'—a mood of coziness and comfortable conviviality—is central to which culture?",
+    "options": ["Danish", "Italian", "Spanish", "Greek"],
+    "answer": "Danish",
+    "keyword": "Hygge home"
+  }
+]
